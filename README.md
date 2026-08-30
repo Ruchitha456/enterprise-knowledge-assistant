@@ -260,7 +260,7 @@ streamlit run app.py
 Clone the repository:
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Ruchitha456/enterprise-knowledge-assistant.git
 cd enterprise-knowledge-assistant
 ```
 
